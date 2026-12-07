@@ -1,0 +1,35 @@
+{
+ "test1.mp4": {
+  "frames": 549,
+  "frames_with_valid_id": 526,
+  "recognition_rate": 0.9581056466302368,
+  "false_positive_detections_rejected": 3,
+  "id_sequence": [
+   0,
+   1,
+   2,
+   2,
+   3,
+   4,
+   5,
+   0
+  ],
+  "median_id_switch_gap_s": 0.06670512042096742,
+  "max_id_switch_gap_s": 0.06670512042096742
+ },
+ "test_room.mp4": {
+  "frames": 625,
+  "frames_with_valid_id": 621,
+  "recognition_rate": 0.9936,
+  "false_positive_detections_rejected": 0,
+  "id_sequence": [
+   5,
+   4,
+   3,
+   2,
+   1
+  ],
+  "median_id_switch_gap_s": 0.06686517333333333,
+  "max_id_switch_gap_s": 0.06686517333333333
+ }
+}

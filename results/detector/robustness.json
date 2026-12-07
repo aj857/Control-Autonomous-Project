@@ -1,0 +1,167 @@
+{
+ "frames_tested": 180,
+ "tests": {
+  "motion_blur": [
+   {
+    "level": 5,
+    "detection_rate": 1.0,
+    "median_distance_change_m": 0.00048171985085265767
+   },
+   {
+    "level": 9,
+    "detection_rate": 0.9888888888888889,
+    "median_distance_change_m": 0.001044641467420615
+   },
+   {
+    "level": 15,
+    "detection_rate": 0.9277777777777778,
+    "median_distance_change_m": 0.021515909073741013
+   },
+   {
+    "level": 21,
+    "detection_rate": 0.7777777777777778,
+    "median_distance_change_m": 0.03382072697706345
+   },
+   {
+    "level": 31,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   }
+  ],
+  "low_light": [
+   {
+    "level": 0.5,
+    "detection_rate": 0.9388888888888889,
+    "median_distance_change_m": 8.275546370362097e-05
+   },
+   {
+    "level": 0.25,
+    "detection_rate": 0.5722222222222222,
+    "median_distance_change_m": 0.0002077092699173111
+   },
+   {
+    "level": 0.12,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 0.06,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 0.03,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   }
+  ],
+  "noise": [
+   {
+    "level": 10,
+    "detection_rate": 0.9944444444444445,
+    "median_distance_change_m": 0.00031431884378463337
+   },
+   {
+    "level": 20,
+    "detection_rate": 0.9555555555555556,
+    "median_distance_change_m": 0.0009238713071339499
+   },
+   {
+    "level": 35,
+    "detection_rate": 0.85,
+    "median_distance_change_m": 0.004086584349090816
+   },
+   {
+    "level": 50,
+    "detection_rate": 0.2388888888888889,
+    "median_distance_change_m": 0.009269228793630901
+   },
+   {
+    "level": 70,
+    "detection_rate": 0.005555555555555556,
+    "median_distance_change_m": 0.011799349965470829
+   }
+  ],
+  "low_resolution": [
+   {
+    "level": 0.6,
+    "detection_rate": 1.0,
+    "median_distance_change_m": 0.0004441517607197687
+   },
+   {
+    "level": 0.45,
+    "detection_rate": 1.0,
+    "median_distance_change_m": 0.0008372860130046456
+   },
+   {
+    "level": 0.33,
+    "detection_rate": 1.0,
+    "median_distance_change_m": 0.0014201621646576235
+   },
+   {
+    "level": 0.25,
+    "detection_rate": 1.0,
+    "median_distance_change_m": 0.0022647066604701283
+   },
+   {
+    "level": 0.18,
+    "detection_rate": 0.9555555555555556,
+    "median_distance_change_m": 0.003008367454199079
+   }
+  ],
+  "occlusion": [
+   {
+    "level": 0.05,
+    "detection_rate": 0.9944444444444445,
+    "median_distance_change_m": 0.0025050954995722297
+   },
+   {
+    "level": 0.1,
+    "detection_rate": 0.55,
+    "median_distance_change_m": 0.003380848894479982
+   },
+   {
+    "level": 0.2,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 0.3,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 0.45,
+    "detection_rate": 0.0,
+    "median_distance_change_m": null
+   }
+  ],
+  "oblique": [
+   {
+    "level": 20,
+    "detection_rate": 1.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 35,
+    "detection_rate": 1.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 50,
+    "detection_rate": 1.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 60,
+    "detection_rate": 1.0,
+    "median_distance_change_m": null
+   },
+   {
+    "level": 70,
+    "detection_rate": 0.9944444444444445,
+    "median_distance_change_m": null
+   }
+  ]
+ }
+}
