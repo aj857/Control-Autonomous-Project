@@ -1,0 +1,119 @@
+[
+ {
+  "case": "baseline (sigma_bg 0.003, vz prior 0.12, d=40 ms)",
+  "map_change_rms_m": 0.0,
+  "map_change_max_m": 0.0,
+  "orthogonality_dev_deg": 9.21832014942254,
+  "marker_height_std_m": 0.176659662656457,
+  "gyro_bias_y": 0.0058328604563037,
+  "cost": 302.2529097717271
+ },
+ {
+  "case": "gyro-bias prior sigma 0.001",
+  "map_change_rms_m": 0.17664992318698844,
+  "map_change_max_m": 0.3643449970128571,
+  "orthogonality_dev_deg": 5.370249166087736,
+  "marker_height_std_m": 0.1767117896743684,
+  "gyro_bias_y": 0.0008017533360407915,
+  "cost": 304.4449906289358
+ },
+ {
+  "case": "gyro-bias prior sigma 0.01",
+  "map_change_rms_m": 0.5054461494292837,
+  "map_change_max_m": 1.0427873121488738,
+  "orthogonality_dev_deg": 20.591339510441315,
+  "marker_height_std_m": 0.17641150272388031,
+  "gyro_bias_y": 0.020640433722723412,
+  "cost": 296.115333508882
+ },
+ {
+  "case": "gyro-bias prior sigma 0.03",
+  "map_change_rms_m": 0.6989611872365837,
+  "map_change_max_m": 1.4417957507349253,
+  "orthogonality_dev_deg": 24.82170423392665,
+  "marker_height_std_m": 0.17629667600515972,
+  "gyro_bias_y": 0.02657217185792124,
+  "cost": 293.6724677676904
+ },
+ {
+  "case": "no vertical-velocity prior",
+  "map_change_rms_m": 0.40976248066753307,
+  "map_change_max_m": 1.0146474484302281,
+  "orthogonality_dev_deg": 9.21983582924839,
+  "marker_height_std_m": 0.5724203288880889,
+  "gyro_bias_y": 0.005830276699367355,
+  "cost": 209.76569207650184
+ },
+ {
+  "case": "no VO direction factors",
+  "map_change_rms_m": 0.14776298725668593,
+  "map_change_max_m": 0.27720418338802205,
+  "orthogonality_dev_deg": 9.189102899608171,
+  "marker_height_std_m": 0.17622507701891169,
+  "gyro_bias_y": 0.005813678713749869,
+  "cost": 297.2659980295151
+ },
+ {
+  "case": "no gravity (tilt) factors",
+  "map_change_rms_m": 0.18341603428804806,
+  "map_change_max_m": 0.4243506795643911,
+  "orthogonality_dev_deg": 9.226334454279675,
+  "marker_height_std_m": 0.19512141857871146,
+  "gyro_bias_y": 0.006017971947456132,
+  "cost": 225.99826826792807
+ },
+ {
+  "case": "marker rotation sigma 1 deg",
+  "map_change_rms_m": 0.32899782716873716,
+  "map_change_max_m": 0.6831226856573775,
+  "orthogonality_dev_deg": 16.196042747663906,
+  "marker_height_std_m": 0.17726696403079392,
+  "gyro_bias_y": 0.010271992981922728,
+  "cost": 554.5044439677075
+ },
+ {
+  "case": "marker rotation sigma 10 deg",
+  "map_change_rms_m": 0.37146240562425337,
+  "map_change_max_m": 0.7522484031510235,
+  "orthogonality_dev_deg": 2.4142020141356775,
+  "marker_height_std_m": 0.17695069759771148,
+  "gyro_bias_y": 0.0013087774547532929,
+  "cost": 247.33730407160692
+ },
+ {
+  "case": "time offset -100 ms",
+  "map_change_rms_m": 0.15372190080953746,
+  "map_change_max_m": 0.24200826944567724,
+  "orthogonality_dev_deg": 8.588973640509828,
+  "marker_height_std_m": 0.1757252032857035,
+  "gyro_bias_y": 0.005392141257172965,
+  "cost": 327.3326617132353
+ },
+ {
+  "case": "time offset +100 ms",
+  "map_change_rms_m": 0.1007824082537635,
+  "map_change_max_m": 0.1812892405230463,
+  "orthogonality_dev_deg": 9.119624365302238,
+  "marker_height_std_m": 0.1820839116733676,
+  "gyro_bias_y": 0.0057672073479882015,
+  "cost": 317.40196099583954
+ },
+ {
+  "case": "marker side 155 mm (vs 160)",
+  "map_change_rms_m": 0.05569667400596289,
+  "map_change_max_m": 0.07074927341393214,
+  "orthogonality_dev_deg": 9.177528697011418,
+  "marker_height_std_m": 0.1722322591143624,
+  "gyro_bias_y": 0.005807795534669684,
+  "cost": 298.04996336835285
+ },
+ {
+  "case": "marker side 165 mm (vs 160)",
+  "map_change_rms_m": 0.05551820788811788,
+  "map_change_max_m": 0.07054701441537158,
+  "orthogonality_dev_deg": 9.26008177671059,
+  "marker_height_std_m": 0.18107725516259845,
+  "gyro_bias_y": 0.005858561024510269,
+  "cost": 306.5772811917404
+ }
+]

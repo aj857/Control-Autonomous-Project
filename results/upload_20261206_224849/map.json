@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "frame": "W: gravity aligned (z up), origin at anchor marker centre, x = horizontal projection of anchor x axis",
+  "transform_convention": "T_W_M maps homogeneous marker-frame coordinates into W (metres)",
+  "anchor_id": 0,
+  "marker_length_m": 0.16,
+  "dictionary": "DICT_4X4_50",
+  "markers": {
+    "0": {
+      "T_W_M": [
+        [
+          0.996084254,
+          -0.077906674,
+          0.041793639,
+          0.0
+        ],
+        [
+          0.0,
+          -0.472730381,
+          -0.881207119,
+          0.0
+        ],
+        [
+          0.088409039,
+          0.877756536,
+          -0.470879289,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cov_rot_rad2": null,
+      "cov_pos_m2": null,
+      "observations": 157,
+      "status": "anchor"
+    }
+  },
+  "source": {
+    "dataset": "upload_20261206_224849",
+    "method": "batch VI-SLAM",
+    "keyframes": 348
+  },
+  "created": "2026-12-06T17:19:30+00:00",
+  "digest": "adc33ac392625ceab18ee22ced306e2d9f317cffb650cd7336f579abe8e1ab3e"
+}
