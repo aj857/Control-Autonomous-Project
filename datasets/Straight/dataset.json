@@ -1,0 +1,29 @@
+{
+  "name": "upload_20261206_233452",
+  "title": "upload_20261206_233452",
+  "format": "phyphox",
+  "files": {
+    "video": "Line.mp4"
+  },
+  "calibration": "calibration/camera_calibration.npz",
+  "camera_imu": {
+    "R_B_C": "android_rear_portrait",
+    "time_offset_s": "auto"
+  },
+  "marker": {
+    "dictionary": "DICT_4X4_50",
+    "length_m": 0.16,
+    "valid_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

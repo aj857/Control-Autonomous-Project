@@ -1,0 +1,41 @@
+{
+  "name": "room_run1",
+  "title": "Room mapping walk - 7 wall markers, handheld phone (Samsung SM-S918B)",
+  "format": "phyphox",
+  "recorded": "2026-11-05 07:56:40 IST",
+  "device": "Samsung Galaxy S23 Ultra (SM-S918B), rear camera, portrait",
+  "files": {
+    "video": "room_mapping.mp4",
+    "gyroscope": "Gyroscope.csv",
+    "accelerometer": "Accelerometer.csv",
+    "linear_acceleration": "Linear Acceleration.csv",
+    "events": "time.csv"
+  },
+  "calibration": "calibration/camera_calibration.npz",
+  "camera_imu": {
+    "R_B_C": "android_rear_portrait",
+    "t_B_C_m": [0.0, 0.0, 0.0],
+    "time_offset_s": "auto"
+  },
+  "marker": {
+    "dictionary": "DICT_4X4_50",
+    "length_m": 0.16,
+    "valid_ids": [0, 1, 2, 3, 4, 5, 6],
+    "id_remap": [
+      {"printed_id": 0, "after_s": 15.0, "map_id": 6,
+       "reason": "Legacy capture used two physical prints of ID 0 on adjacent walls. The gyroscope shows ~285 deg of turning between the two sightings, confirming they are different landmarks (not a revisit)."}
+    ]
+  },
+  "sensors": {
+    "gyroscope": "STMicro LSM6DSO, ~422 Hz",
+    "accelerometer": "STMicro LSM6DSO, ~422 Hz",
+    "linear_acceleration": "Android fused (QTI), ~211 Hz",
+    "camera": "478x850 @ 29.9 fps (downscaled from 1080x1920 calibration mode)"
+  },
+  "room_setup": {
+    "markers": "7 printed ArUco DICT_4X4_50 markers, 160 mm black square, on 4 walls, approx. chest height, roughly fronto-parallel to wall",
+    "route": "Single handheld walk around the room panning from wall to wall; the camera returns to the wall adjacent to the start (open loop, ~285 deg total turn)",
+    "lighting": "Indoor artificial light, dim, motion blur during pans"
+  },
+  "ground_truth": "Not surveyed. Marker PnP within each visibility interval is used as a local reference for outage experiments. Fill datasets/room_run1/marker_survey.csv if tape measurements become available."
+}

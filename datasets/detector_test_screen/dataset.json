@@ -1,0 +1,10 @@
+{
+  "name": "detector_test_screen",
+  "title": "Detector / ID test - markers displayed on a laptop screen (visual only)",
+  "format": "video_only",
+  "files": {"video": "test1.mp4"},
+  "extra_videos": ["test_room.mp4"],
+  "calibration": "calibration/camera_calibration.npz",
+  "marker": {"dictionary": "DICT_4X4_50", "length_m": 0.16, "valid_ids": [0,1,2,3,4,5,6]},
+  "notes": "Markers shown full-screen on a laptop and switched with the keyboard. Physical size differs from 160 mm, so metric pose is not meaningful; used for ID recognition rate, ID-switch latency and false-positive rejection tests."
+}
